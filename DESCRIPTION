@@ -1,0 +1,18 @@
+
+Package: statease
+Title: Simplified Statistical Analysis Tools
+Version: 0.1.0
+Authors@R: person("Vedant", "Pasari",
+    email = "vedantpasari2005@gmail.com",
+    role = c("aut", "cre"))
+Description: Provides simple and efficient tools for
+    descriptive statistics, missing value analysis,
+    outlier detection, normality testing, correlation,
+    confidence intervals, hypothesis testing and regression analysis.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
